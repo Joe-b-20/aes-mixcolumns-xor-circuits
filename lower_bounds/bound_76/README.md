@@ -1,5 +1,10 @@
 # The 76 extension: facts and status
 
+**Update, 1 January 2027.** 76 <= L(M) <= 88 is now established unconditionally by a separate argument
+checked in Lean 4, published with its verification records in
+[xor-circuit-research/lower-bound-proofs/mixcolumns-lb76-lean](https://github.com/Joe-b-20/xor-circuit-research/tree/main/lower-bound-proofs/mixcolumns-lb76-lean). The extension described below is superseded by that
+proof; it remains unpublished, and this page is kept as a record of what it was.
+
 **Claim.** No circuit of 75 two-input XOR gates computes AES MixColumns, hence 76 <= L(M) <= 88.
 
 **What it is.** A proof document of about 2,200 lines (dated 2026-09-30) that extends the 75 argument of the

@@ -9,6 +9,16 @@ With the verified 88-gate circuits of this repository:
 A certified extension to 76 exists but is not published and not claimed here; `bound_76/README.md` states the
 facts about it. Nothing here says that 88 is optimal or gives an 87-gate circuit.
 
+**Update, 1 January 2027.** The bound is now **76**: a separate argument, formalized and checked entirely in
+Lean 4 (`MC.interval76`, no `sorry`, no external Lean packages), is published with its verification records in
+[xor-circuit-research/lower-bound-proofs/mixcolumns-lb76-lean](https://github.com/Joe-b-20/xor-circuit-research/tree/main/lower-bound-proofs/mixcolumns-lb76-lean), so
+
+    76 <= L(M) <= 88        the current bound (Lean 4 proof, 2027-01-01)
+
+This folder is unchanged: the 75 note below stands as published (review draft, version 1.1) and its checks
+still run in CI; the certificate-based 76 extension described in `bound_76/README.md` is superseded by the
+Lean proof.
+
 ## Status, stated plainly
 
 | | the 75 bound | the 76 extension |
@@ -81,3 +91,4 @@ the review draft; the concept DOI 10.5281/zenodo.21299092 always resolves to the
 |---|---|---|
 | 1.0 | 2026-10-01 | first review draft of the 75 note; 76 described (release v4.0.0, DOI 10.5281/zenodo.23091495) |
 | 1.1 | 2026-10-02 | after an external review: the runner now fails loudly (no pipe into `tail`; stress and LP scripts exit nonzero; LP cross-check optional), one cross-reference in the note fixed (Lemma 10.2 / F9), the 76 no longer displayed as a bracket here, CI runs the package |
+| 1.1 (note unchanged) | 2027-01-01 | update note added above: 76 <= L(M) <= 88 is established by a separate proof checked in Lean 4, published in xor-circuit-research; the 75 note, its checks and `bound_76/README.md` are unchanged apart from the same note |

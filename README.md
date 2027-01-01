@@ -6,8 +6,11 @@
 Small 2-input-XOR circuits for one column of AES MixColumns (a fixed linear map
 of 32 bits to 32 bits; four copies make one round's MixColumns). The circuits
 are plain functions — any masking/side-channel analysis is yours. Nothing is
-claimed optimal; a computer-assisted proof of the lower bound 75 (review draft)
-is in [`lower_bounds/`](lower_bounds/), so `75 ≤ L(M) ≤ 88`.
+claimed optimal. Every such circuit needs at least 76 gates, proved in Lean 4
+(published 1 January 2027 in
+[xor-circuit-research/lower-bound-proofs/mixcolumns-lb76-lean](https://github.com/Joe-b-20/xor-circuit-research/tree/main/lower-bound-proofs/mixcolumns-lb76-lean)),
+so `76 ≤ L(M) ≤ 88`. The earlier computer-assisted proof of the lower bound 75
+(review draft) is in [`lower_bounds/`](lower_bounds/).
 
 ## Verify (Python 3 standard library, under a second)
 
@@ -138,10 +141,15 @@ whose chain reads no circuit at all.
 One line each. The proofs, instruments, negative results and open leads are in
 [slp-plateau-search](https://github.com/Joe-b-20/slp-plateau-search):
 
-- Any circuit needs **≥ 75** gates — a computer-assisted proof, offered as a
-  review draft with its checkers in [`lower_bounds/`](lower_bounds/) (it
-  supersedes the earlier ≥ 56). So `75 ≤ L(M) ≤ 88`. A certified but less
-  reviewed extension to **≥ 76** is described there as well.
+- Any circuit needs **≥ 76** gates — proved in Lean 4 (checked by the Lean
+  kernel, no `sorry`, no external Lean packages), by a separate argument from
+  the 75 note below; the complete project with its verification records is in
+  [xor-circuit-research/lower-bound-proofs/mixcolumns-lb76-lean](https://github.com/Joe-b-20/xor-circuit-research/tree/main/lower-bound-proofs/mixcolumns-lb76-lean)
+  (published 1 January 2027). So `76 ≤ L(M) ≤ 88`.
+- Before that, any circuit needs **≥ 75** gates — a computer-assisted proof,
+  offered as a review draft with its checkers in [`lower_bounds/`](lower_bounds/)
+  (it supersedes the earlier ≥ 56). The certificate-based extension to **≥ 76**
+  described there is superseded by the Lean proof.
 - Any depth-3 circuit needs **≥ 80** (checkable certificate) and **≥ 81** by a
   time-limited solver bound.
 - Any circuit where no gate's inputs share a bit needs **≥ 92**; the 102 here is
