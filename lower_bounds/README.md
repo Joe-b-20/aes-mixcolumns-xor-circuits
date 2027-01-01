@@ -83,7 +83,9 @@ and it is what a reviewer must read.
 This folder was first published as release v4.0.0 of the repository (2026-10-01, commit `4e12c2a`, Zenodo version
 DOI 10.5281/zenodo.23091495) and corrected in release v4.0.1 (2026-10-02, note version 1.1, fail-loud runner), archived
 as version DOI [10.5281/zenodo.23104188](https://doi.org/10.5281/zenodo.23104188). Cite the v4.0.1 version DOI for
-the review draft; the concept DOI 10.5281/zenodo.21299092 always resolves to the latest release.
+the review draft; the concept DOI 10.5281/zenodo.21299092 always resolves to the latest release. Release v4.1.0
+(2027-01-01, version DOI [10.5281/zenodo.25884024](https://doi.org/10.5281/zenodo.25884024)) adds only the update note above;
+cite it, together with the Lean proof's own repository, for the statement 76 <= L(M) <= 88.
 
 ## Versions
 

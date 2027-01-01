@@ -14,6 +14,9 @@ identifiers:
     value: 10.5281/zenodo.21299092
     description: "Concept DOI for all versions; resolves to the latest release. Cite this one unless you need a specific version."
   - type: doi
+    value: 10.5281/zenodo.25884024
+    description: "Version DOI of the v4.1.0 deposit: documentation release stating 76 <= L(M) <= 88, proved in Lean 4 in the companion repository xor-circuit-research (lower-bound-proofs/mixcolumns-lb76-lean); the 75 note is unchanged."
+  - type: doi
     value: 10.5281/zenodo.23104188
     description: "Version DOI of the v4.0.1 deposit: the corrected verification runner and proof note version 1.1. Cite this one for the lower-bound review draft."
   - type: doi
